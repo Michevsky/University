@@ -1,0 +1,28 @@
+{% load static %}
+<!doctype html>
+<html>
+  <head>
+    <title>Вход</title>
+    <link rel="stylesheet" href="{% static 'css/login.css' %}" />
+  </head>
+  <body>
+    <div class="content">
+      <h1>Вход</h1>
+      <form method="POST">
+        {% csrf_token %}
+        <input
+          type="text"
+          name="username"
+          placeholder="Имя пользователя"
+          value="{{ username }}"
+        />
+        <input type="password" name="password" placeholder="Пароль" />
+        <input type="submit" value="Войти" />
+      </form>
+      {% if error %}
+      <div class="error">{{ error }}</div>
+      {% endif %}
+      <p>Нет аккаунта? <a href="{% url 'register' %}">Зарегистрироваться</a></p>
+    </div>
+  </body>
+</html>

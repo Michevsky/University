@@ -1,0 +1,110 @@
+body {
+  background: #1abc9c;
+  font-family: Tahoma, Arial, sans-serif;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+/* Общие стили для шапки */
+.header {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.header img {
+  display: block;
+  width: 318px;
+  margin: 0 auto;
+}
+
+/* Стили для контента */
+.archive {
+  width: 960px;
+  margin: 0 auto;
+}
+
+.article {
+  width: 960px;
+  margin: 0 auto;
+}
+
+/* Стили для информации об авторе и дате */
+.article-info {
+  overflow: hidden; /* чтобы float работал */
+  margin-bottom: 20px;
+}
+
+.article-author {
+  width: 50%;
+  float: left;
+}
+
+.article-created-date {
+  text-align: right;
+}
+
+/* Ссылки */
+.post-title a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.post-title a:hover {
+  text-decoration: underline;
+}
+
+.back-link {
+  margin-top: 20px;
+}
+
+.back-link a {
+  color: #ffffff;
+  text-decoration: none;
+  border-bottom: 1px solid #ffffff;
+}
+/* Стили для одного поста на главной */
+.one-post {
+  margin-bottom: 40px;
+  position: relative; /* для будущих эффектов */
+}
+
+.post-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.article-text {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-top: 10px;
+}
+.article h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.article .article-info {
+  margin-bottom: 30px;
+}
+
+.article .article-text {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.back-link {
+  margin-top: 30px;
+}
+.create-post-link {
+  color: #ffffff;
+  text-decoration: none;
+  border: 1px solid #ffffff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-left: 20px;
+}
+.create-post-link:hover {
+  background: #ffffff;
+  color: #1abc9c;
+}
